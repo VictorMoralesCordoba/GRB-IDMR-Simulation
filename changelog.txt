@@ -1,0 +1,39 @@
+GRB–IDMR Scalar–Tensor Simulator
+Version: v2.3
+Author: Victor Eduardo Morales Córdoba
+Date: 24 October 2025
+
+CHANGELOG
+
+[✓] Initial release of scalar–tensor simulation module for GRB modeling
+    - Implements scalar field profile, metric modulation, dual mass mechanism, and scalar connection
+    - Based on extended IDMR–YM Lagrangian structure
+
+[✓] Visualization system added
+    - Generates 6-panel composite plot: scalar field, metric, mass terms, connection, deviation, gradient
+    - Includes normalized comparison plot for radial evolution
+
+[✓] Parameter calibration for GRB-scale physics
+    - Adjusted φ₀, w, α, β, ε for realistic scalar amplitude and metric deviation
+    - Field profile centered at r = 0 with decay radius ~2000 km
+
+[✓] Technical summary printout added
+    - Displays calibrated parameters and central values at r = 0.1 km
+    - Includes mass mechanism analysis and characteristic radius
+
+[✓] Output directory and file generation
+    - All plots saved in `idmr_ym_grb_simulation/`
+    - Files: `idmr_ym_complete_system.png`, `normalized_comparison.png`
+
+[✓] README.md updated (English version)
+    - Includes physical framework, parameters, results, citation block with ORCID and contact
+
+[✓] Error handling and formatting fixes
+    - Corrected matplotlib color/style syntax
+    - Improved axis labels and grid visibility
+
+Next steps:
+    - Integration with GRB observational datasets (Swift, Fermi)
+    - Empirical validation with real events
+    - LaTeX module insertion and Zenodo publication
+
